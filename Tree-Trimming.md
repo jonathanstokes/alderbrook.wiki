@@ -6,7 +6,7 @@ Foster beautiful trees, by trimming at least 20% of the green foliage every year
 # When do we trim trees?
 We trim trees ideally in spring, any time after the last frost.  They can also be trimmed in summer, but well before the leaves shed in the fall.
 
-# What branches to I take?
+# What branches do I take?
 Step back from the tree and visualize what 1/5th (to 1/3rd) of the green foliage would look like.  Then select which branches to trim based on the following preferences, in order from most important to least:
 
 1. **Whiskers first**. Especially for Live Oak trees, the small branches that grow low on the trunk each year can always be trimmed. These would not generally do well if allowed to grow on their own, and they don't contribute much toward the green foliage limit.
