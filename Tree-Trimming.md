@@ -6,6 +6,8 @@ Foster beautiful trees, by trimming at least 20% of the green foliage every year
 # When do we trim trees?
 We trim trees ideally in spring, any time after the last frost.  They can also be trimmed in summer, but well before the leaves shed in the fall.
 
+Update regarding Live Oak trees: There are some who suggest only trimming when the beetle that spreads Oak Wilt is not active, like when it's too hot or too cold for them. We didn't do this for the first 15 years of managing our property, and it worked out fine.
+
 # What branches do I take?
 Step back from the tree and visualize what 1/5th (to 1/3rd) of the green foliage would look like.  Then select which branches to trim based on the following preferences, in order from most important to least:
 
